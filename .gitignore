@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large datasets
+brisc2025_data/
+kaggleData.zip
+
+# Model weights
+*.pth
+
+# Optional: logs
+*.log
